@@ -44,7 +44,7 @@ Keep it short, friendly and practical.
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
         )
         recommendation_text = response.choices[0].message.content
@@ -84,7 +84,7 @@ Answer this fashion question briefly and helpfully in 2-3 sentences:
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
         )
         return {"reply": response.choices[0].message.content}
@@ -157,7 +157,7 @@ Keep it friendly, short and practical. Start with "Good morning! Today's outfit:
 """
 
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
         )
         recommendation_text = response.choices[0].message.content

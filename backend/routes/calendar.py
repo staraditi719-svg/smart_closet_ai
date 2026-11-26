@@ -56,7 +56,7 @@ Give a short outfit plan in 2-3 sentences. Be specific about which clothes to we
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
         )
         recommendation = response.choices[0].message.content

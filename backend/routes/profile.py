@@ -92,7 +92,7 @@ Keep it friendly and personal!
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             messages=[{"role": "user", "content": prompt}]
         )
         return {"recommendation": response.choices[0].message.content}
